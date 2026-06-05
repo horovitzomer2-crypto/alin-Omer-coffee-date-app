@@ -4,3 +4,6 @@ dist
 *.log
 .env
 .env.*
+
+# Unused storyboard / test crops (app uses SVG + public/cafes only)
+public/illustrations/
